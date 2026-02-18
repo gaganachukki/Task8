@@ -1,0 +1,38 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #f2f2f2;
+    text-align: center;
+    margin-top: 80px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.container {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 8px;
+    width: 250px;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: violet;
+    color: white;
+    border-radius: 10%;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkviolet;
+}
+
+ol {
+    width: 300px;
+    margin: auto;
+    text-align: left;
+}
+
